@@ -4,6 +4,9 @@
   "compatibility_date": "2026-12-21",
   "workers_dev": true,
   "keep_vars": true,
+  "vars": {
+    "VU_SITE_ORIGIN": "https://services1.vururalp1.workers.dev"
+  },
   "assets": {
     "directory": "./site",
     "binding": "ASSETS",
